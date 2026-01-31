@@ -1,0 +1,1535 @@
+>Cluster 0
+0	560aa, >pathogen_1... at 97.14%
+1	293aa, >pathogen_196... at 55.97%
+2	288aa, >pathogen_259... at 97.22%
+3	288aa, >pathogen_438... at 100.00%
+4	560aa, >pathogen_589... at 100.00%
+5	995aa, >pathogen_604... *
+6	566aa, >pathogen_707... at 99.47%
+7	99aa, >pathogen_722... at 97.98%
+8	99aa, >pathogen_860... at 100.00%
+>Cluster 1
+0	992aa, >pathogen_403... *
+1	992aa, >pathogen_499... at 99.80%
+>Cluster 2
+0	952aa, >pathogen_739... *
+>Cluster 3
+0	946aa, >pathogen_262... *
+1	938aa, >pathogen_977... at 80.49%
+>Cluster 4
+0	925aa, >pathogen_561... at 85.95%
+1	935aa, >pathogen_597... at 97.65%
+2	944aa, >pathogen_689... *
+>Cluster 5
+0	938aa, >pathogen_849... *
+>Cluster 6
+0	903aa, >pathogen_293... at 43.74%
+1	904aa, >pathogen_528... at 43.81%
+2	931aa, >pathogen_922... *
+>Cluster 7
+0	912aa, >pathogen_622... *
+>Cluster 8
+0	696aa, >pathogen_379... at 100.00%
+1	911aa, >pathogen_685... *
+>Cluster 9
+0	886aa, >pathogen_488... at 73.02%
+1	907aa, >pathogen_531... *
+>Cluster 10
+0	900aa, >pathogen_55... at 64.67%
+1	903aa, >pathogen_119... at 70.10%
+2	900aa, >pathogen_341... at 66.56%
+3	900aa, >pathogen_359... at 66.22%
+4	903aa, >pathogen_473... at 70.21%
+5	905aa, >pathogen_588... *
+6	900aa, >pathogen_768... at 67.00%
+7	905aa, >pathogen_902... at 94.81%
+8	903aa, >pathogen_958... at 59.03%
+9	900aa, >pathogen_971... at 64.78%
+>Cluster 11
+0	904aa, >pathogen_563... *
+>Cluster 12
+0	879aa, >pathogen_945... *
+>Cluster 13
+0	874aa, >pathogen_967... *
+>Cluster 14
+0	865aa, >pathogen_62... *
+1	843aa, >pathogen_268... at 69.75%
+2	479aa, >pathogen_447... at 73.70%
+3	860aa, >pathogen_493... at 75.47%
+4	484aa, >pathogen_562... at 72.93%
+5	345aa, >pathogen_777... at 76.52%
+6	483aa, >pathogen_857... at 73.29%
+7	856aa, >pathogen_940... at 73.48%
+>Cluster 15
+0	859aa, >pathogen_862... *
+>Cluster 16
+0	857aa, >pathogen_592... *
+1	857aa, >pathogen_794... at 99.65%
+>Cluster 17
+0	856aa, >pathogen_705... *
+>Cluster 18
+0	851aa, >pathogen_176... *
+>Cluster 19
+0	845aa, >pathogen_642... *
+>Cluster 20
+0	844aa, >pathogen_934... *
+>Cluster 21
+0	843aa, >pathogen_84... *
+>Cluster 22
+0	843aa, >pathogen_455... *
+>Cluster 23
+0	838aa, >pathogen_856... *
+>Cluster 24
+0	835aa, >pathogen_786... *
+>Cluster 25
+0	186aa, >pathogen_312... at 52.15%
+1	817aa, >pathogen_878... *
+>Cluster 26
+0	815aa, >pathogen_836... *
+>Cluster 27
+0	807aa, >pathogen_420... *
+>Cluster 28
+0	807aa, >pathogen_818... *
+1	794aa, >pathogen_955... at 56.55%
+>Cluster 29
+0	792aa, >pathogen_923... *
+>Cluster 30
+0	786aa, >pathogen_236... *
+>Cluster 31
+0	785aa, >pathogen_200... *
+>Cluster 32
+0	785aa, >pathogen_448... *
+>Cluster 33
+0	776aa, >pathogen_840... *
+>Cluster 34
+0	775aa, >pathogen_659... *
+>Cluster 35
+0	771aa, >pathogen_535... *
+>Cluster 36
+0	759aa, >pathogen_57... *
+1	759aa, >pathogen_232... at 96.18%
+2	759aa, >pathogen_314... at 96.84%
+3	759aa, >pathogen_468... at 95.65%
+4	759aa, >pathogen_483... at 95.39%
+5	759aa, >pathogen_583... at 96.71%
+6	759aa, >pathogen_754... at 95.78%
+7	759aa, >pathogen_819... at 96.05%
+>Cluster 37
+0	757aa, >pathogen_81... *
+1	757aa, >pathogen_170... at 95.64%
+2	757aa, >pathogen_244... at 99.87%
+3	757aa, >pathogen_265... at 96.83%
+4	757aa, >pathogen_308... at 95.24%
+5	757aa, >pathogen_543... at 97.49%
+6	757aa, >pathogen_706... at 96.96%
+7	757aa, >pathogen_721... at 96.30%
+8	757aa, >pathogen_748... at 96.83%
+>Cluster 38
+0	752aa, >pathogen_271... *
+>Cluster 39
+0	746aa, >pathogen_171... *
+>Cluster 40
+0	744aa, >pathogen_801... *
+>Cluster 41
+0	741aa, >pathogen_593... *
+>Cluster 42
+0	739aa, >pathogen_307... *
+>Cluster 43
+0	736aa, >pathogen_833... *
+1	736aa, >pathogen_848... at 98.64%
+>Cluster 44
+0	735aa, >pathogen_413... *
+>Cluster 45
+0	735aa, >pathogen_992... *
+>Cluster 46
+0	718aa, >pathogen_557... *
+>Cluster 47
+0	716aa, >pathogen_157... *
+1	716aa, >pathogen_281... at 93.99%
+2	716aa, >pathogen_544... at 95.53%
+3	716aa, >pathogen_843... at 93.72%
+4	716aa, >pathogen_899... at 94.97%
+5	93aa, >pathogen_956... at 59.14%
+>Cluster 48
+0	709aa, >pathogen_417... *
+>Cluster 49
+0	448aa, >pathogen_50... at 53.79%
+1	457aa, >pathogen_371... at 51.86%
+2	456aa, >pathogen_502... at 90.57%
+3	450aa, >pathogen_510... at 92.22%
+4	709aa, >pathogen_602... *
+5	450aa, >pathogen_881... at 80.44%
+>Cluster 50
+0	174aa, >pathogen_26... at 55.75%
+1	172aa, >pathogen_51... at 51.74%
+2	708aa, >pathogen_103... *
+3	688aa, >pathogen_113... at 74.13%
+4	695aa, >pathogen_286... at 72.52%
+5	708aa, >pathogen_347... at 99.72%
+6	688aa, >pathogen_972... at 74.13%
+>Cluster 51
+0	703aa, >pathogen_143... *
+>Cluster 52
+0	150aa, >pathogen_508... at 98.67%
+1	701aa, >pathogen_733... *
+>Cluster 53
+0	631aa, >pathogen_110... at 97.31%
+1	631aa, >pathogen_131... at 79.87%
+2	54aa, >pathogen_296... at 98.15%
+3	631aa, >pathogen_633... at 92.08%
+4	631aa, >pathogen_757... at 92.08%
+5	631aa, >pathogen_759... at 96.20%
+6	695aa, >pathogen_783... *
+7	54aa, >pathogen_806... at 98.15%
+8	54aa, >pathogen_821... at 66.67%
+9	685aa, >pathogen_859... at 78.83%
+10	631aa, >pathogen_877... at 92.23%
+11	54aa, >pathogen_903... at 94.44%
+>Cluster 54
+0	693aa, >pathogen_538... *
+>Cluster 55
+0	691aa, >pathogen_338... *
+>Cluster 56
+0	690aa, >pathogen_575... *
+>Cluster 57
+0	680aa, >pathogen_912... *
+>Cluster 58
+0	676aa, >pathogen_743... *
+>Cluster 59
+0	676aa, >pathogen_790... *
+>Cluster 60
+0	672aa, >pathogen_334... *
+>Cluster 61
+0	671aa, >pathogen_100... *
+>Cluster 62
+0	657aa, >pathogen_263... *
+>Cluster 63
+0	629aa, >pathogen_264... at 51.83%
+1	649aa, >pathogen_325... at 58.24%
+2	649aa, >pathogen_365... at 58.40%
+3	649aa, >pathogen_465... at 53.93%
+4	649aa, >pathogen_666... at 54.55%
+5	657aa, >pathogen_983... *
+>Cluster 64
+0	651aa, >pathogen_855... *
+>Cluster 65
+0	648aa, >pathogen_360... *
+>Cluster 66
+0	641aa, >pathogen_186... *
+1	237aa, >pathogen_343... at 93.25%
+2	641aa, >pathogen_351... at 89.08%
+3	641aa, >pathogen_844... at 97.19%
+>Cluster 67
+0	635aa, >pathogen_708... *
+>Cluster 68
+0	634aa, >pathogen_917... *
+>Cluster 69
+0	626aa, >pathogen_395... *
+>Cluster 70
+0	623aa, >pathogen_684... *
+>Cluster 71
+0	397aa, >pathogen_410... at 100.00%
+1	621aa, >pathogen_511... *
+2	312aa, >pathogen_766... at 98.08%
+>Cluster 72
+0	619aa, >pathogen_249... at 46.53%
+1	617aa, >pathogen_321... at 44.89%
+2	619aa, >pathogen_375... at 46.37%
+3	621aa, >pathogen_713... *
+4	618aa, >pathogen_744... at 46.28%
+5	618aa, >pathogen_809... at 46.12%
+6	618aa, >pathogen_933... at 46.12%
+7	618aa, >pathogen_936... at 46.12%
+8	618aa, >pathogen_995... at 46.12%
+>Cluster 73
+0	617aa, >pathogen_500... *
+1	617aa, >pathogen_993... at 97.08%
+>Cluster 74
+0	610aa, >pathogen_145... *
+>Cluster 75
+0	607aa, >pathogen_512... *
+1	607aa, >pathogen_927... at 99.51%
+2	607aa, >pathogen_970... at 99.84%
+>Cluster 76
+0	605aa, >pathogen_393... *
+>Cluster 77
+0	605aa, >pathogen_541... *
+>Cluster 78
+0	605aa, >pathogen_845... *
+>Cluster 79
+0	604aa, >pathogen_606... *
+1	602aa, >pathogen_635... at 78.74%
+>Cluster 80
+0	591aa, >pathogen_258... *
+1	591aa, >pathogen_477... at 74.96%
+2	591aa, >pathogen_497... at 86.80%
+3	591aa, >pathogen_576... at 95.94%
+4	591aa, >pathogen_656... at 95.43%
+5	591aa, >pathogen_674... at 88.16%
+6	591aa, >pathogen_921... at 88.66%
+>Cluster 81
+0	526aa, >pathogen_163... at 97.34%
+1	587aa, >pathogen_432... *
+2	526aa, >pathogen_975... at 95.25%
+>Cluster 82
+0	587aa, >pathogen_443... *
+>Cluster 83
+0	586aa, >pathogen_66... *
+>Cluster 84
+0	585aa, >pathogen_363... *
+>Cluster 85
+0	582aa, >pathogen_202... *
+>Cluster 86
+0	580aa, >pathogen_297... *
+1	580aa, >pathogen_785... at 97.76%
+>Cluster 87
+0	580aa, >pathogen_459... *
+1	580aa, >pathogen_909... at 99.48%
+>Cluster 88
+0	580aa, >pathogen_570... *
+>Cluster 89
+0	574aa, >pathogen_435... *
+>Cluster 90
+0	574aa, >pathogen_446... *
+>Cluster 91
+0	570aa, >pathogen_266... *
+>Cluster 92
+0	569aa, >pathogen_693... *
+>Cluster 93
+0	566aa, >pathogen_335... *
+1	565aa, >pathogen_628... at 43.01%
+2	565aa, >pathogen_658... at 43.01%
+3	565aa, >pathogen_846... at 43.01%
+4	328aa, >pathogen_946... at 98.48%
+>Cluster 94
+0	566aa, >pathogen_709... *
+1	152aa, >pathogen_908... at 100.00%
+>Cluster 95
+0	551aa, >pathogen_32... at 99.64%
+1	561aa, >pathogen_79... *
+>Cluster 96
+0	559aa, >pathogen_974... *
+>Cluster 97
+0	558aa, >pathogen_847... *
+>Cluster 98
+0	534aa, >pathogen_253... at 99.81%
+1	288aa, >pathogen_278... at 99.65%
+2	553aa, >pathogen_962... *
+>Cluster 99
+0	550aa, >pathogen_402... *
+>Cluster 100
+0	550aa, >pathogen_527... *
+>Cluster 101
+0	550aa, >pathogen_630... *
+>Cluster 102
+0	549aa, >pathogen_537... *
+>Cluster 103
+0	505aa, >pathogen_12... at 65.54%
+1	505aa, >pathogen_29... at 65.54%
+2	501aa, >pathogen_61... at 64.87%
+3	504aa, >pathogen_167... at 65.08%
+4	539aa, >pathogen_394... *
+>Cluster 104
+0	538aa, >pathogen_216... *
+1	538aa, >pathogen_599... at 89.41%
+>Cluster 105
+0	535aa, >pathogen_758... *
+>Cluster 106
+0	530aa, >pathogen_3... *
+>Cluster 107
+0	529aa, >pathogen_396... *
+1	529aa, >pathogen_401... at 98.11%
+>Cluster 108
+0	525aa, >pathogen_37... *
+1	525aa, >pathogen_746... at 99.62%
+2	525aa, >pathogen_811... at 97.14%
+>Cluster 109
+0	525aa, >pathogen_65... *
+>Cluster 110
+0	389aa, >pathogen_24... at 56.56%
+1	231aa, >pathogen_35... at 66.67%
+2	500aa, >pathogen_54... at 52.80%
+3	500aa, >pathogen_64... at 52.20%
+4	131aa, >pathogen_135... at 46.56%
+5	513aa, >pathogen_161... at 76.80%
+6	522aa, >pathogen_180... at 58.81%
+7	523aa, >pathogen_199... *
+8	507aa, >pathogen_431... at 53.65%
+9	132aa, >pathogen_551... at 47.73%
+10	55aa, >pathogen_702... at 41.82%
+11	131aa, >pathogen_776... at 47.33%
+12	521aa, >pathogen_812... at 58.73%
+13	512aa, >pathogen_837... at 52.93%
+14	506aa, >pathogen_841... at 59.49%
+>Cluster 111
+0	517aa, >pathogen_59... *
+1	171aa, >pathogen_985... at 54.39%
+>Cluster 112
+0	516aa, >pathogen_185... *
+1	501aa, >pathogen_464... at 44.51%
+>Cluster 113
+0	515aa, >pathogen_694... *
+>Cluster 114
+0	498aa, >pathogen_539... at 70.68%
+1	514aa, >pathogen_959... *
+>Cluster 115
+0	512aa, >pathogen_802... *
+1	512aa, >pathogen_864... at 99.02%
+>Cluster 116
+0	512aa, >pathogen_892... *
+>Cluster 117
+0	511aa, >pathogen_151... *
+>Cluster 118
+0	507aa, >pathogen_19... *
+1	299aa, >pathogen_205... at 76.59%
+2	507aa, >pathogen_252... at 97.24%
+3	299aa, >pathogen_302... at 80.60%
+4	299aa, >pathogen_550... at 80.27%
+>Cluster 119
+0	507aa, >pathogen_738... *
+>Cluster 120
+0	506aa, >pathogen_328... *
+1	506aa, >pathogen_725... at 95.26%
+>Cluster 121
+0	497aa, >pathogen_564... at 55.13%
+1	495aa, >pathogen_644... at 54.75%
+2	495aa, >pathogen_692... at 59.60%
+3	500aa, >pathogen_911... *
+>Cluster 122
+0	180aa, >pathogen_166... at 93.33%
+1	498aa, >pathogen_368... *
+2	498aa, >pathogen_430... at 92.97%
+3	498aa, >pathogen_521... at 90.56%
+4	498aa, >pathogen_571... at 90.56%
+5	498aa, >pathogen_618... at 91.16%
+6	498aa, >pathogen_700... at 91.37%
+7	498aa, >pathogen_895... at 91.77%
+8	498aa, >pathogen_938... at 93.78%
+9	498aa, >pathogen_966... at 91.37%
+>Cluster 123
+0	498aa, >pathogen_398... *
+>Cluster 124
+0	497aa, >pathogen_237... *
+1	497aa, >pathogen_957... at 99.60%
+>Cluster 125
+0	497aa, >pathogen_954... *
+>Cluster 126
+0	496aa, >pathogen_699... *
+>Cluster 127
+0	496aa, >pathogen_734... *
+1	491aa, >pathogen_880... at 42.77%
+>Cluster 128
+0	482aa, >pathogen_108... at 49.38%
+1	495aa, >pathogen_342... at 98.18%
+2	496aa, >pathogen_796... *
+>Cluster 129
+0	491aa, >pathogen_23... *
+1	486aa, >pathogen_620... at 58.64%
+>Cluster 130
+0	491aa, >pathogen_370... *
+1	491aa, >pathogen_414... at 98.37%
+>Cluster 131
+0	490aa, >pathogen_72... *
+1	490aa, >pathogen_667... at 86.12%
+>Cluster 132
+0	490aa, >pathogen_910... *
+>Cluster 133
+0	489aa, >pathogen_191... *
+>Cluster 134
+0	489aa, >pathogen_426... *
+>Cluster 135
+0	489aa, >pathogen_710... *
+>Cluster 136
+0	488aa, >pathogen_120... *
+1	487aa, >pathogen_578... at 89.32%
+>Cluster 137
+0	488aa, >pathogen_217... *
+>Cluster 138
+0	176aa, >pathogen_60... at 100.00%
+1	486aa, >pathogen_192... at 69.96%
+2	488aa, >pathogen_240... *
+>Cluster 139
+0	451aa, >pathogen_78... at 88.91%
+1	454aa, >pathogen_890... at 50.22%
+2	487aa, >pathogen_928... *
+>Cluster 140
+0	486aa, >pathogen_317... *
+>Cluster 141
+0	486aa, >pathogen_524... *
+1	486aa, >pathogen_825... at 43.83%
+>Cluster 142
+0	483aa, >pathogen_596... *
+>Cluster 143
+0	482aa, >pathogen_462... *
+>Cluster 144
+0	481aa, >pathogen_187... *
+>Cluster 145
+0	481aa, >pathogen_763... *
+>Cluster 146
+0	479aa, >pathogen_75... *
+1	479aa, >pathogen_614... at 99.16%
+>Cluster 147
+0	476aa, >pathogen_221... *
+>Cluster 148
+0	473aa, >pathogen_25... *
+>Cluster 149
+0	466aa, >pathogen_289... at 66.74%
+1	455aa, >pathogen_373... at 52.09%
+2	473aa, >pathogen_639... *
+3	473aa, >pathogen_816... at 99.79%
+>Cluster 150
+0	470aa, >pathogen_515... *
+>Cluster 151
+0	447aa, >pathogen_214... at 63.31%
+1	448aa, >pathogen_326... at 59.82%
+2	447aa, >pathogen_449... at 63.09%
+3	447aa, >pathogen_479... at 61.52%
+4	466aa, >pathogen_505... *
+5	447aa, >pathogen_771... at 61.30%
+6	452aa, >pathogen_871... at 60.40%
+7	448aa, >pathogen_941... at 59.82%
+8	448aa, >pathogen_991... at 58.93%
+>Cluster 152
+0	465aa, >pathogen_173... *
+>Cluster 153
+0	461aa, >pathogen_220... *
+>Cluster 154
+0	461aa, >pathogen_337... *
+>Cluster 155
+0	460aa, >pathogen_10... *
+>Cluster 156
+0	460aa, >pathogen_213... *
+>Cluster 157
+0	455aa, >pathogen_965... *
+>Cluster 158
+0	453aa, >pathogen_11... at 94.26%
+1	453aa, >pathogen_349... at 92.49%
+2	454aa, >pathogen_525... *
+>Cluster 159
+0	454aa, >pathogen_820... *
+>Cluster 160
+0	450aa, >pathogen_611... *
+>Cluster 161
+0	449aa, >pathogen_140... *
+>Cluster 162
+0	444aa, >pathogen_456... *
+>Cluster 163
+0	437aa, >pathogen_595... *
+>Cluster 164
+0	429aa, >pathogen_42... at 75.52%
+1	130aa, >pathogen_223... at 60.77%
+2	433aa, >pathogen_556... *
+>Cluster 165
+0	429aa, >pathogen_422... at 61.77%
+1	429aa, >pathogen_506... at 62.47%
+2	429aa, >pathogen_664... at 79.95%
+3	433aa, >pathogen_863... *
+>Cluster 166
+0	429aa, >pathogen_400... *
+>Cluster 167
+0	429aa, >pathogen_641... *
+>Cluster 168
+0	417aa, >pathogen_418... at 41.49%
+1	428aa, >pathogen_598... *
+2	423aa, >pathogen_673... at 76.60%
+3	415aa, >pathogen_814... at 43.37%
+>Cluster 169
+0	426aa, >pathogen_574... *
+>Cluster 170
+0	403aa, >pathogen_34... at 50.12%
+1	397aa, >pathogen_615... at 55.16%
+2	422aa, >pathogen_687... at 54.03%
+3	423aa, >pathogen_765... *
+>Cluster 171
+0	422aa, >pathogen_529... *
+>Cluster 172
+0	421aa, >pathogen_276... *
+1	421aa, >pathogen_696... at 99.76%
+>Cluster 173
+0	420aa, >pathogen_306... *
+>Cluster 174
+0	420aa, >pathogen_523... *
+>Cluster 175
+0	420aa, >pathogen_813... *
+>Cluster 176
+0	419aa, >pathogen_807... *
+>Cluster 177
+0	418aa, >pathogen_384... *
+>Cluster 178
+0	418aa, >pathogen_769... *
+>Cluster 179
+0	417aa, >pathogen_184... *
+>Cluster 180
+0	417aa, >pathogen_969... *
+>Cluster 181
+0	410aa, >pathogen_688... *
+>Cluster 182
+0	407aa, >pathogen_53... *
+>Cluster 183
+0	407aa, >pathogen_669... *
+>Cluster 184
+0	406aa, >pathogen_876... *
+>Cluster 185
+0	405aa, >pathogen_40... *
+1	405aa, >pathogen_101... at 98.77%
+2	400aa, >pathogen_760... at 43.75%
+>Cluster 186
+0	404aa, >pathogen_267... *
+>Cluster 187
+0	404aa, >pathogen_485... *
+>Cluster 188
+0	404aa, >pathogen_549... *
+1	386aa, >pathogen_677... at 84.46%
+>Cluster 189
+0	402aa, >pathogen_867... *
+>Cluster 190
+0	386aa, >pathogen_425... at 100.00%
+1	401aa, >pathogen_742... *
+>Cluster 191
+0	401aa, >pathogen_986... *
+>Cluster 192
+0	400aa, >pathogen_352... *
+>Cluster 193
+0	389aa, >pathogen_107... at 89.46%
+1	400aa, >pathogen_953... *
+>Cluster 194
+0	398aa, >pathogen_795... *
+>Cluster 195
+0	397aa, >pathogen_96... *
+>Cluster 196
+0	396aa, >pathogen_803... *
+>Cluster 197
+0	394aa, >pathogen_285... *
+>Cluster 198
+0	394aa, >pathogen_487... *
+1	394aa, >pathogen_737... at 98.48%
+>Cluster 199
+0	368aa, >pathogen_48... at 40.49%
+1	383aa, >pathogen_723... at 41.51%
+2	372aa, >pathogen_750... at 44.89%
+3	394aa, >pathogen_756... *
+>Cluster 200
+0	391aa, >pathogen_416... *
+>Cluster 201
+0	388aa, >pathogen_5... *
+>Cluster 202
+0	388aa, >pathogen_22... *
+>Cluster 203
+0	388aa, >pathogen_367... *
+>Cluster 204
+0	384aa, >pathogen_852... *
+>Cluster 205
+0	383aa, >pathogen_245... *
+>Cluster 206
+0	382aa, >pathogen_93... *
+>Cluster 207
+0	381aa, >pathogen_361... *
+>Cluster 208
+0	380aa, >pathogen_793... *
+>Cluster 209
+0	371aa, >pathogen_254... *
+>Cluster 210
+0	365aa, >pathogen_255... at 52.33%
+1	365aa, >pathogen_261... at 52.33%
+2	368aa, >pathogen_362... at 40.49%
+3	367aa, >pathogen_451... at 41.69%
+4	184aa, >pathogen_573... at 40.22%
+5	365aa, >pathogen_732... at 45.75%
+6	370aa, >pathogen_778... *
+7	353aa, >pathogen_900... at 45.61%
+>Cluster 211
+0	368aa, >pathogen_165... at 98.64%
+1	369aa, >pathogen_169... *
+>Cluster 212
+0	363aa, >pathogen_89... at 70.52%
+1	367aa, >pathogen_260... *
+2	363aa, >pathogen_458... at 71.07%
+3	363aa, >pathogen_513... at 71.35%
+4	363aa, >pathogen_552... at 74.38%
+5	363aa, >pathogen_566... at 72.73%
+6	363aa, >pathogen_870... at 73.83%
+>Cluster 213
+0	365aa, >pathogen_132... *
+>Cluster 214
+0	354aa, >pathogen_137... at 76.55%
+1	362aa, >pathogen_243... *
+>Cluster 215
+0	357aa, >pathogen_282... *
+>Cluster 216
+0	357aa, >pathogen_504... *
+>Cluster 217
+0	354aa, >pathogen_631... *
+>Cluster 218
+0	353aa, >pathogen_204... *
+1	353aa, >pathogen_234... at 96.88%
+2	353aa, >pathogen_472... at 97.17%
+3	331aa, >pathogen_772... at 76.44%
+>Cluster 219
+0	352aa, >pathogen_159... *
+1	352aa, >pathogen_294... at 99.15%
+2	352aa, >pathogen_657... at 54.55%
+>Cluster 220
+0	234aa, >pathogen_90... at 100.00%
+1	352aa, >pathogen_406... *
+>Cluster 221
+0	351aa, >pathogen_536... *
+>Cluster 222
+0	167aa, >pathogen_85... at 43.71%
+1	61aa, >pathogen_378... at 80.33%
+2	349aa, >pathogen_444... *
+3	320aa, >pathogen_937... at 50.63%
+>Cluster 223
+0	347aa, >pathogen_440... *
+>Cluster 224
+0	345aa, >pathogen_411... *
+1	341aa, >pathogen_773... at 93.55%
+>Cluster 225
+0	343aa, >pathogen_731... *
+>Cluster 226
+0	342aa, >pathogen_133... *
+>Cluster 227
+0	340aa, >pathogen_437... *
+>Cluster 228
+0	340aa, >pathogen_839... *
+>Cluster 229
+0	339aa, >pathogen_18... *
+1	285aa, >pathogen_279... at 98.95%
+>Cluster 230
+0	338aa, >pathogen_122... *
+>Cluster 231
+0	338aa, >pathogen_209... *
+>Cluster 232
+0	337aa, >pathogen_728... *
+>Cluster 233
+0	336aa, >pathogen_139... *
+>Cluster 234
+0	336aa, >pathogen_350... *
+1	336aa, >pathogen_492... at 99.70%
+>Cluster 235
+0	334aa, >pathogen_377... *
+>Cluster 236
+0	333aa, >pathogen_315... *
+>Cluster 237
+0	332aa, >pathogen_480... *
+>Cluster 238
+0	332aa, >pathogen_990... *
+>Cluster 239
+0	331aa, >pathogen_80... *
+>Cluster 240
+0	331aa, >pathogen_916... *
+>Cluster 241
+0	329aa, >pathogen_310... *
+>Cluster 242
+0	327aa, >pathogen_280... *
+>Cluster 243
+0	327aa, >pathogen_397... *
+>Cluster 244
+0	327aa, >pathogen_603... *
+>Cluster 245
+0	326aa, >pathogen_336... *
+>Cluster 246
+0	320aa, >pathogen_21... *
+1	257aa, >pathogen_978... at 100.00%
+>Cluster 247
+0	319aa, >pathogen_178... *
+>Cluster 248
+0	318aa, >pathogen_356... *
+>Cluster 249
+0	316aa, >pathogen_764... *
+>Cluster 250
+0	315aa, >pathogen_735... *
+>Cluster 251
+0	314aa, >pathogen_886... *
+>Cluster 252
+0	312aa, >pathogen_233... *
+>Cluster 253
+0	312aa, >pathogen_409... *
+>Cluster 254
+0	311aa, >pathogen_127... *
+>Cluster 255
+0	310aa, >pathogen_569... *
+>Cluster 256
+0	309aa, >pathogen_150... *
+>Cluster 257
+0	306aa, >pathogen_83... *
+>Cluster 258
+0	306aa, >pathogen_579... *
+>Cluster 259
+0	302aa, >pathogen_142... at 57.28%
+1	305aa, >pathogen_646... *
+>Cluster 260
+0	301aa, >pathogen_126... at 49.50%
+1	305aa, >pathogen_712... *
+2	299aa, >pathogen_951... at 42.14%
+>Cluster 261
+0	304aa, >pathogen_747... *
+>Cluster 262
+0	297aa, >pathogen_56... at 46.80%
+1	303aa, >pathogen_885... *
+>Cluster 263
+0	302aa, >pathogen_67... *
+>Cluster 264
+0	225aa, >pathogen_41... at 100.00%
+1	302aa, >pathogen_241... *
+2	292aa, >pathogen_327... at 43.49%
+>Cluster 265
+0	302aa, >pathogen_637... *
+>Cluster 266
+0	301aa, >pathogen_149... *
+>Cluster 267
+0	301aa, >pathogen_613... *
+>Cluster 268
+0	300aa, >pathogen_63... *
+1	300aa, >pathogen_542... at 98.33%
+>Cluster 269
+0	300aa, >pathogen_340... *
+>Cluster 270
+0	300aa, >pathogen_896... *
+>Cluster 271
+0	299aa, >pathogen_364... *
+>Cluster 272
+0	299aa, >pathogen_655... *
+>Cluster 273
+0	297aa, >pathogen_246... *
+>Cluster 274
+0	296aa, >pathogen_901... *
+>Cluster 275
+0	295aa, >pathogen_829... *
+>Cluster 276
+0	150aa, >pathogen_503... at 50.00%
+1	294aa, >pathogen_679... *
+2	291aa, >pathogen_681... at 52.58%
+>Cluster 277
+0	293aa, >pathogen_115... *
+1	293aa, >pathogen_160... at 97.61%
+2	293aa, >pathogen_850... at 97.95%
+>Cluster 278
+0	291aa, >pathogen_587... *
+1	291aa, >pathogen_929... at 76.29%
+>Cluster 279
+0	290aa, >pathogen_963... *
+>Cluster 280
+0	289aa, >pathogen_39... *
+1	289aa, >pathogen_129... at 98.27%
+2	289aa, >pathogen_668... at 99.31%
+3	243aa, >pathogen_698... at 53.50%
+>Cluster 281
+0	289aa, >pathogen_894... *
+>Cluster 282
+0	288aa, >pathogen_804... *
+>Cluster 283
+0	286aa, >pathogen_193... *
+>Cluster 284
+0	190aa, >pathogen_147... at 85.26%
+1	237aa, >pathogen_295... at 71.73%
+2	286aa, >pathogen_888... *
+3	239aa, >pathogen_913... at 99.16%
+>Cluster 285
+0	284aa, >pathogen_385... *
+>Cluster 286
+0	282aa, >pathogen_605... *
+>Cluster 287
+0	282aa, >pathogen_609... *
+>Cluster 288
+0	281aa, >pathogen_82... *
+>Cluster 289
+0	278aa, >pathogen_36... *
+1	278aa, >pathogen_353... at 99.28%
+>Cluster 290
+0	278aa, >pathogen_207... *
+1	278aa, >pathogen_582... at 99.28%
+>Cluster 291
+0	278aa, >pathogen_591... *
+>Cluster 292
+0	176aa, >pathogen_433... at 86.93%
+1	276aa, >pathogen_608... *
+>Cluster 293
+0	276aa, >pathogen_672... *
+>Cluster 294
+0	275aa, >pathogen_44... *
+>Cluster 295
+0	273aa, >pathogen_77... *
+>Cluster 296
+0	272aa, >pathogen_201... *
+1	272aa, >pathogen_842... at 99.63%
+>Cluster 297
+0	272aa, >pathogen_292... *
+1	266aa, >pathogen_475... at 90.60%
+>Cluster 298
+0	271aa, >pathogen_27... *
+>Cluster 299
+0	271aa, >pathogen_665... *
+>Cluster 300
+0	269aa, >pathogen_231... *
+>Cluster 301
+0	269aa, >pathogen_329... *
+>Cluster 302
+0	269aa, >pathogen_729... *
+>Cluster 303
+0	267aa, >pathogen_831... *
+>Cluster 304
+0	266aa, >pathogen_330... *
+1	261aa, >pathogen_345... at 44.44%
+2	265aa, >pathogen_389... at 87.55%
+3	235aa, >pathogen_624... at 75.32%
+4	257aa, >pathogen_947... at 41.63%
+>Cluster 305
+0	265aa, >pathogen_71... *
+>Cluster 306
+0	265aa, >pathogen_148... *
+>Cluster 307
+0	209aa, >pathogen_112... at 100.00%
+1	206aa, >pathogen_164... at 97.09%
+2	209aa, >pathogen_427... at 95.22%
+3	265aa, >pathogen_810... *
+>Cluster 308
+0	263aa, >pathogen_442... *
+1	248aa, >pathogen_580... at 98.39%
+>Cluster 309
+0	261aa, >pathogen_381... *
+1	261aa, >pathogen_800... at 84.29%
+2	261aa, >pathogen_879... at 97.32%
+3	261aa, >pathogen_914... at 70.11%
+4	261aa, >pathogen_994... at 83.14%
+>Cluster 310
+0	258aa, >pathogen_452... *
+1	244aa, >pathogen_964... at 98.36%
+>Cluster 311
+0	257aa, >pathogen_181... *
+>Cluster 312
+0	257aa, >pathogen_288... *
+1	257aa, >pathogen_680... at 99.61%
+>Cluster 313
+0	92aa, >pathogen_554... at 52.17%
+1	223aa, >pathogen_799... at 43.50%
+2	257aa, >pathogen_874... *
+>Cluster 314
+0	256aa, >pathogen_390... *
+>Cluster 315
+0	256aa, >pathogen_704... *
+>Cluster 316
+0	256aa, >pathogen_891... *
+>Cluster 317
+0	255aa, >pathogen_660... *
+1	255aa, >pathogen_830... at 53.73%
+>Cluster 318
+0	254aa, >pathogen_331... *
+>Cluster 319
+0	254aa, >pathogen_486... *
+>Cluster 320
+0	253aa, >pathogen_49... *
+>Cluster 321
+0	253aa, >pathogen_875... *
+>Cluster 322
+0	252aa, >pathogen_4... *
+1	252aa, >pathogen_175... at 98.02%
+2	252aa, >pathogen_461... at 97.62%
+3	245aa, >pathogen_701... at 93.88%
+>Cluster 323
+0	252aa, >pathogen_125... *
+>Cluster 324
+0	251aa, >pathogen_423... *
+1	251aa, >pathogen_634... at 81.27%
+>Cluster 325
+0	248aa, >pathogen_540... at 50.81%
+1	248aa, >pathogen_559... at 50.81%
+2	251aa, >pathogen_632... *
+>Cluster 326
+0	251aa, >pathogen_815... *
+>Cluster 327
+0	248aa, >pathogen_138... *
+1	248aa, >pathogen_926... at 99.60%
+>Cluster 328
+0	246aa, >pathogen_662... *
+>Cluster 329
+0	245aa, >pathogen_318... *
+1	245aa, >pathogen_882... at 96.33%
+>Cluster 330
+0	245aa, >pathogen_736... *
+>Cluster 331
+0	244aa, >pathogen_650... *
+>Cluster 332
+0	241aa, >pathogen_46... *
+>Cluster 333
+0	241aa, >pathogen_453... *
+>Cluster 334
+0	241aa, >pathogen_647... *
+>Cluster 335
+0	240aa, >pathogen_156... *
+>Cluster 336
+0	239aa, >pathogen_387... *
+>Cluster 337
+0	239aa, >pathogen_782... *
+>Cluster 338
+0	230aa, >pathogen_8... at 70.87%
+1	230aa, >pathogen_28... at 90.00%
+2	230aa, >pathogen_76... at 90.00%
+3	230aa, >pathogen_118... at 81.74%
+4	225aa, >pathogen_123... at 85.78%
+5	237aa, >pathogen_130... *
+6	237aa, >pathogen_251... at 91.98%
+7	230aa, >pathogen_270... at 67.39%
+8	230aa, >pathogen_272... at 89.13%
+9	230aa, >pathogen_382... at 68.70%
+10	217aa, >pathogen_454... at 83.87%
+11	230aa, >pathogen_463... at 88.70%
+12	230aa, >pathogen_470... at 90.00%
+13	230aa, >pathogen_481... at 87.83%
+14	230aa, >pathogen_577... at 90.43%
+15	225aa, >pathogen_683... at 86.67%
+16	230aa, >pathogen_711... at 89.57%
+17	237aa, >pathogen_717... at 97.05%
+18	55aa, >pathogen_751... at 87.27%
+19	219aa, >pathogen_789... at 79.91%
+20	230aa, >pathogen_869... at 83.48%
+21	215aa, >pathogen_948... at 86.05%
+>Cluster 339
+0	235aa, >pathogen_621... *
+>Cluster 340
+0	234aa, >pathogen_91... *
+1	234aa, >pathogen_996... at 98.72%
+>Cluster 341
+0	230aa, >pathogen_720... *
+>Cluster 342
+0	229aa, >pathogen_98... *
+1	229aa, >pathogen_501... at 99.13%
+>Cluster 343
+0	229aa, >pathogen_121... *
+>Cluster 344
+0	229aa, >pathogen_792... *
+1	229aa, >pathogen_827... at 61.57%
+>Cluster 345
+0	228aa, >pathogen_943... *
+>Cluster 346
+0	227aa, >pathogen_339... *
+1	190aa, >pathogen_519... at 42.63%
+2	218aa, >pathogen_980... at 44.04%
+>Cluster 347
+0	226aa, >pathogen_45... *
+>Cluster 348
+0	226aa, >pathogen_305... *
+1	206aa, >pathogen_861... at 99.03%
+>Cluster 349
+0	226aa, >pathogen_755... *
+>Cluster 350
+0	225aa, >pathogen_38... *
+1	222aa, >pathogen_95... at 44.59%
+2	225aa, >pathogen_354... at 99.56%
+>Cluster 351
+0	225aa, >pathogen_826... *
+>Cluster 352
+0	224aa, >pathogen_105... *
+1	224aa, >pathogen_369... at 94.64%
+>Cluster 353
+0	224aa, >pathogen_250... *
+>Cluster 354
+0	223aa, >pathogen_412... *
+1	223aa, >pathogen_984... at 97.76%
+>Cluster 355
+0	222aa, >pathogen_99... *
+>Cluster 356
+0	221aa, >pathogen_517... *
+1	220aa, >pathogen_695... at 75.00%
+>Cluster 357
+0	221aa, >pathogen_897... *
+>Cluster 358
+0	220aa, >pathogen_740... *
+>Cluster 359
+0	182aa, >pathogen_471... at 100.00%
+1	220aa, >pathogen_781... *
+>Cluster 360
+0	219aa, >pathogen_218... *
+>Cluster 361
+0	219aa, >pathogen_730... *
+>Cluster 362
+0	218aa, >pathogen_445... *
+>Cluster 363
+0	217aa, >pathogen_102... *
+1	217aa, >pathogen_586... at 58.06%
+2	217aa, >pathogen_714... at 74.65%
+3	217aa, >pathogen_907... at 98.16%
+>Cluster 364
+0	215aa, >pathogen_9... *
+1	215aa, >pathogen_482... at 99.07%
+>Cluster 365
+0	215aa, >pathogen_86... *
+1	215aa, >pathogen_691... at 93.02%
+2	215aa, >pathogen_949... at 92.56%
+>Cluster 366
+0	215aa, >pathogen_925... *
+>Cluster 367
+0	195aa, >pathogen_324... at 100.00%
+1	214aa, >pathogen_567... *
+>Cluster 368
+0	183aa, >pathogen_198... at 95.63%
+1	183aa, >pathogen_290... at 91.26%
+2	183aa, >pathogen_301... at 100.00%
+3	212aa, >pathogen_311... *
+4	193aa, >pathogen_323... at 89.64%
+5	183aa, >pathogen_450... at 91.80%
+6	212aa, >pathogen_607... at 99.53%
+>Cluster 369
+0	206aa, >pathogen_128... at 83.98%
+1	205aa, >pathogen_211... at 76.59%
+2	206aa, >pathogen_219... at 84.95%
+3	206aa, >pathogen_238... at 89.32%
+4	206aa, >pathogen_287... at 84.95%
+5	210aa, >pathogen_304... at 86.67%
+6	212aa, >pathogen_383... *
+7	206aa, >pathogen_533... at 79.61%
+8	211aa, >pathogen_572... at 81.52%
+>Cluster 370
+0	187aa, >pathogen_106... at 47.59%
+1	210aa, >pathogen_457... *
+>Cluster 371
+0	206aa, >pathogen_242... *
+>Cluster 372
+0	204aa, >pathogen_154... *
+1	204aa, >pathogen_905... at 99.51%
+>Cluster 373
+0	204aa, >pathogen_555... *
+>Cluster 374
+0	204aa, >pathogen_715... *
+>Cluster 375
+0	204aa, >pathogen_918... *
+>Cluster 376
+0	203aa, >pathogen_16... *
+>Cluster 377
+0	202aa, >pathogen_982... *
+>Cluster 378
+0	201aa, >pathogen_832... *
+>Cluster 379
+0	200aa, >pathogen_421... *
+>Cluster 380
+0	199aa, >pathogen_770... *
+>Cluster 381
+0	198aa, >pathogen_197... *
+>Cluster 382
+0	198aa, >pathogen_610... *
+>Cluster 383
+0	197aa, >pathogen_226... *
+>Cluster 384
+0	194aa, >pathogen_741... *
+>Cluster 385
+0	194aa, >pathogen_749... *
+>Cluster 386
+0	192aa, >pathogen_158... *
+1	192aa, >pathogen_474... at 97.92%
+2	192aa, >pathogen_553... at 81.77%
+3	192aa, >pathogen_625... at 63.02%
+>Cluster 387
+0	192aa, >pathogen_172... *
+1	192aa, >pathogen_206... at 89.58%
+>Cluster 388
+0	191aa, >pathogen_14... *
+1	191aa, >pathogen_530... at 99.48%
+>Cluster 389
+0	190aa, >pathogen_47... at 100.00%
+1	190aa, >pathogen_257... at 89.47%
+2	176aa, >pathogen_682... at 89.77%
+3	191aa, >pathogen_718... *
+4	190aa, >pathogen_834... at 97.89%
+>Cluster 390
+0	190aa, >pathogen_489... *
+>Cluster 391
+0	190aa, >pathogen_590... *
+>Cluster 392
+0	189aa, >pathogen_195... *
+>Cluster 393
+0	189aa, >pathogen_851... *
+1	170aa, >pathogen_915... at 58.82%
+>Cluster 394
+0	154aa, >pathogen_69... at 70.13%
+1	154aa, >pathogen_215... at 67.53%
+2	154aa, >pathogen_224... at 71.43%
+3	154aa, >pathogen_228... at 71.43%
+4	188aa, >pathogen_291... *
+5	154aa, >pathogen_904... at 69.48%
+>Cluster 395
+0	188aa, >pathogen_981... *
+>Cluster 396
+0	187aa, >pathogen_626... *
+>Cluster 397
+0	186aa, >pathogen_235... *
+1	186aa, >pathogen_507... at 88.17%
+>Cluster 398
+0	186aa, >pathogen_545... *
+1	186aa, >pathogen_854... at 97.31%
+>Cluster 399
+0	186aa, >pathogen_690... *
+>Cluster 400
+0	186aa, >pathogen_824... *
+>Cluster 401
+0	183aa, >pathogen_300... *
+>Cluster 402
+0	183aa, >pathogen_919... *
+>Cluster 403
+0	182aa, >pathogen_320... *
+>Cluster 404
+0	182aa, >pathogen_629... *
+>Cluster 405
+0	182aa, >pathogen_930... *
+>Cluster 406
+0	181aa, >pathogen_348... *
+>Cluster 407
+0	177aa, >pathogen_585... *
+>Cluster 408
+0	176aa, >pathogen_6... *
+>Cluster 409
+0	175aa, >pathogen_31... at 96.57%
+1	176aa, >pathogen_189... *
+>Cluster 410
+0	176aa, >pathogen_534... *
+1	163aa, >pathogen_670... at 45.40%
+2	175aa, >pathogen_745... at 98.29%
+>Cluster 411
+0	175aa, >pathogen_269... *
+>Cluster 412
+0	175aa, >pathogen_357... *
+>Cluster 413
+0	175aa, >pathogen_753... *
+>Cluster 414
+0	172aa, >pathogen_332... *
+>Cluster 415
+0	171aa, >pathogen_124... *
+>Cluster 416
+0	171aa, >pathogen_146... *
+>Cluster 417
+0	171aa, >pathogen_989... *
+>Cluster 418
+0	170aa, >pathogen_686... *
+>Cluster 419
+0	168aa, >pathogen_284... *
+1	97aa, >pathogen_408... at 72.16%
+2	168aa, >pathogen_640... at 89.29%
+3	168aa, >pathogen_784... at 70.83%
+4	168aa, >pathogen_791... at 74.40%
+5	168aa, >pathogen_872... at 71.43%
+>Cluster 420
+0	91aa, >pathogen_144... at 48.35%
+1	166aa, >pathogen_203... at 40.96%
+2	166aa, >pathogen_222... at 40.36%
+3	168aa, >pathogen_478... *
+>Cluster 421
+0	167aa, >pathogen_516... *
+>Cluster 422
+0	166aa, >pathogen_319... *
+>Cluster 423
+0	166aa, >pathogen_366... *
+>Cluster 424
+0	165aa, >pathogen_399... *
+>Cluster 425
+0	165aa, >pathogen_649... *
+>Cluster 426
+0	162aa, >pathogen_344... *
+>Cluster 427
+0	161aa, >pathogen_407... at 100.00%
+1	162aa, >pathogen_752... *
+>Cluster 428
+0	161aa, >pathogen_309... *
+>Cluster 429
+0	159aa, >pathogen_256... at 82.39%
+1	160aa, >pathogen_594... *
+>Cluster 430
+0	158aa, >pathogen_74... *
+1	149aa, >pathogen_460... at 52.35%
+2	158aa, >pathogen_663... at 84.81%
+3	149aa, >pathogen_779... at 48.99%
+4	158aa, >pathogen_787... at 68.35%
+5	151aa, >pathogen_898... at 49.67%
+6	149aa, >pathogen_987... at 47.65%
+7	158aa, >pathogen_988... at 55.70%
+>Cluster 431
+0	148aa, >pathogen_273... at 44.59%
+1	155aa, >pathogen_372... at 70.32%
+2	157aa, >pathogen_436... *
+3	141aa, >pathogen_526... at 51.77%
+>Cluster 432
+0	153aa, >pathogen_439... *
+>Cluster 433
+0	152aa, >pathogen_87... *
+>Cluster 434
+0	152aa, >pathogen_155... *
+>Cluster 435
+0	151aa, >pathogen_514... *
+>Cluster 436
+0	150aa, >pathogen_134... *
+1	142aa, >pathogen_388... at 46.48%
+2	150aa, >pathogen_509... at 81.33%
+3	150aa, >pathogen_761... at 99.33%
+>Cluster 437
+0	150aa, >pathogen_619... *
+>Cluster 438
+0	150aa, >pathogen_939... *
+>Cluster 439
+0	149aa, >pathogen_638... *
+>Cluster 440
+0	149aa, >pathogen_676... *
+>Cluster 441
+0	148aa, >pathogen_17... *
+>Cluster 442
+0	148aa, >pathogen_210... *
+>Cluster 443
+0	140aa, >pathogen_392... *
+>Cluster 444
+0	140aa, >pathogen_636... *
+>Cluster 445
+0	139aa, >pathogen_616... *
+>Cluster 446
+0	138aa, >pathogen_316... *
+>Cluster 447
+0	137aa, >pathogen_230... *
+>Cluster 448
+0	137aa, >pathogen_780... *
+>Cluster 449
+0	137aa, >pathogen_924... *
+>Cluster 450
+0	135aa, >pathogen_476... *
+>Cluster 451
+0	132aa, >pathogen_114... *
+>Cluster 452
+0	131aa, >pathogen_703... *
+>Cluster 453
+0	130aa, >pathogen_179... *
+1	130aa, >pathogen_727... at 40.77%
+>Cluster 454
+0	130aa, >pathogen_358... *
+>Cluster 455
+0	130aa, >pathogen_429... *
+>Cluster 456
+0	130aa, >pathogen_724... *
+>Cluster 457
+0	129aa, >pathogen_30... *
+>Cluster 458
+0	125aa, >pathogen_277... at 44.80%
+1	128aa, >pathogen_648... *
+2	125aa, >pathogen_873... at 46.40%
+>Cluster 459
+0	128aa, >pathogen_788... *
+>Cluster 460
+0	127aa, >pathogen_109... *
+>Cluster 461
+0	127aa, >pathogen_229... *
+1	127aa, >pathogen_419... at 48.82%
+2	127aa, >pathogen_652... at 49.61%
+3	127aa, >pathogen_697... at 98.43%
+>Cluster 462
+0	126aa, >pathogen_58... *
+>Cluster 463
+0	126aa, >pathogen_346... *
+>Cluster 464
+0	126aa, >pathogen_931... *
+>Cluster 465
+0	125aa, >pathogen_952... *
+>Cluster 466
+0	124aa, >pathogen_558... *
+>Cluster 467
+0	105aa, >pathogen_92... at 100.00%
+1	100aa, >pathogen_194... at 42.00%
+2	123aa, >pathogen_239... *
+3	104aa, >pathogen_838... at 48.08%
+4	104aa, >pathogen_944... at 47.12%
+5	100aa, >pathogen_968... at 41.00%
+>Cluster 468
+0	123aa, >pathogen_798... *
+1	123aa, >pathogen_887... at 94.31%
+>Cluster 469
+0	121aa, >pathogen_13... *
+1	121aa, >pathogen_43... at 96.69%
+2	121aa, >pathogen_374... at 92.56%
+3	121aa, >pathogen_380... at 92.56%
+4	121aa, >pathogen_386... at 94.21%
+5	121aa, >pathogen_547... at 95.04%
+6	121aa, >pathogen_643... at 95.04%
+7	121aa, >pathogen_767... at 98.35%
+8	121aa, >pathogen_942... at 87.60%
+9	121aa, >pathogen_976... at 95.04%
+>Cluster 470
+0	121aa, >pathogen_893... *
+>Cluster 471
+0	120aa, >pathogen_853... *
+>Cluster 472
+0	118aa, >pathogen_2... *
+>Cluster 473
+0	117aa, >pathogen_274... *
+1	117aa, >pathogen_645... at 99.15%
+>Cluster 474
+0	117aa, >pathogen_797... *
+>Cluster 475
+0	116aa, >pathogen_275... *
+1	116aa, >pathogen_518... at 93.97%
+2	116aa, >pathogen_865... at 97.41%
+>Cluster 476
+0	116aa, >pathogen_532... *
+>Cluster 477
+0	114aa, >pathogen_153... *
+1	114aa, >pathogen_979... at 99.12%
+>Cluster 478
+0	114aa, >pathogen_522... *
+>Cluster 479
+0	114aa, >pathogen_623... *
+>Cluster 480
+0	112aa, >pathogen_20... at 79.46%
+1	113aa, >pathogen_333... *
+>Cluster 481
+0	112aa, >pathogen_671... *
+>Cluster 482
+0	110aa, >pathogen_762... *
+>Cluster 483
+0	109aa, >pathogen_678... *
+>Cluster 484
+0	107aa, >pathogen_94... *
+>Cluster 485
+0	98aa, >pathogen_152... at 41.84%
+1	98aa, >pathogen_227... at 45.92%
+2	105aa, >pathogen_298... *
+3	97aa, >pathogen_441... at 44.33%
+4	105aa, >pathogen_775... at 99.05%
+>Cluster 486
+0	98aa, >pathogen_7... at 48.98%
+1	98aa, >pathogen_484... at 51.02%
+2	98aa, >pathogen_546... at 50.00%
+3	104aa, >pathogen_719... *
+>Cluster 487
+0	103aa, >pathogen_415... *
+1	103aa, >pathogen_520... at 75.73%
+2	102aa, >pathogen_568... at 80.39%
+3	100aa, >pathogen_805... at 47.00%
+4	93aa, >pathogen_889... at 53.76%
+>Cluster 488
+0	103aa, >pathogen_823... *
+>Cluster 489
+0	102aa, >pathogen_627... *
+>Cluster 490
+0	102aa, >pathogen_726... *
+>Cluster 491
+0	101aa, >pathogen_162... *
+>Cluster 492
+0	101aa, >pathogen_434... *
+>Cluster 493
+0	86aa, >pathogen_212... at 69.77%
+1	86aa, >pathogen_247... at 70.93%
+2	86aa, >pathogen_491... at 70.93%
+3	101aa, >pathogen_651... *
+4	86aa, >pathogen_866... at 72.09%
+>Cluster 494
+0	100aa, >pathogen_73... *
+1	100aa, >pathogen_208... at 97.00%
+2	99aa, >pathogen_661... at 69.70%
+>Cluster 495
+0	100aa, >pathogen_116... *
+>Cluster 496
+0	100aa, >pathogen_168... *
+>Cluster 497
+0	99aa, >pathogen_177... *
+>Cluster 498
+0	95aa, >pathogen_33... at 57.89%
+1	99aa, >pathogen_182... *
+2	88aa, >pathogen_405... at 46.59%
+>Cluster 499
+0	99aa, >pathogen_653... *
+>Cluster 500
+0	98aa, >pathogen_494... *
+1	98aa, >pathogen_835... at 98.98%
+>Cluster 501
+0	97aa, >pathogen_183... *
+1	97aa, >pathogen_188... at 92.78%
+2	97aa, >pathogen_617... at 90.72%
+3	97aa, >pathogen_884... at 89.69%
+4	97aa, >pathogen_906... at 91.75%
+>Cluster 502
+0	96aa, >pathogen_97... *
+1	96aa, >pathogen_190... at 88.54%
+2	96aa, >pathogen_225... at 93.75%
+3	96aa, >pathogen_248... at 97.92%
+4	96aa, >pathogen_498... at 94.79%
+5	78aa, >pathogen_950... at 85.90%
+>Cluster 503
+0	96aa, >pathogen_376... *
+>Cluster 504
+0	96aa, >pathogen_404... *
+>Cluster 505
+0	95aa, >pathogen_136... *
+1	94aa, >pathogen_355... at 50.00%
+>Cluster 506
+0	87aa, >pathogen_117... at 49.43%
+1	94aa, >pathogen_716... *
+>Cluster 507
+0	93aa, >pathogen_70... *
+>Cluster 508
+0	92aa, >pathogen_490... *
+>Cluster 509
+0	92aa, >pathogen_584... *
+>Cluster 510
+0	91aa, >pathogen_299... *
+1	91aa, >pathogen_495... at 81.32%
+>Cluster 511
+0	87aa, >pathogen_466... at 93.10%
+1	90aa, >pathogen_822... *
+2	90aa, >pathogen_973... at 97.78%
+>Cluster 512
+0	90aa, >pathogen_932... *
+>Cluster 513
+0	89aa, >pathogen_68... *
+1	85aa, >pathogen_303... at 52.94%
+2	87aa, >pathogen_391... at 51.72%
+3	86aa, >pathogen_612... at 54.65%
+>Cluster 514
+0	88aa, >pathogen_424... *
+1	88aa, >pathogen_817... at 98.86%
+>Cluster 515
+0	88aa, >pathogen_548... *
+>Cluster 516
+0	87aa, >pathogen_808... *
+>Cluster 517
+0	85aa, >pathogen_283... *
+>Cluster 518
+0	84aa, >pathogen_111... *
+>Cluster 519
+0	83aa, >pathogen_52... at 56.63%
+1	84aa, >pathogen_322... *
+2	75aa, >pathogen_601... at 44.00%
+>Cluster 520
+0	81aa, >pathogen_104... at 100.00%
+1	81aa, >pathogen_469... at 82.72%
+2	81aa, >pathogen_828... at 98.77%
+3	82aa, >pathogen_920... *
+>Cluster 521
+0	80aa, >pathogen_600... *
+>Cluster 522
+0	77aa, >pathogen_560... *
+>Cluster 523
+0	77aa, >pathogen_858... *
+>Cluster 524
+0	75aa, >pathogen_88... *
+>Cluster 525
+0	75aa, >pathogen_174... *
+>Cluster 526
+0	72aa, >pathogen_428... at 61.11%
+1	74aa, >pathogen_961... *
+>Cluster 527
+0	73aa, >pathogen_313... *
+>Cluster 528
+0	71aa, >pathogen_15... *
+>Cluster 529
+0	71aa, >pathogen_675... *
+>Cluster 530
+0	71aa, >pathogen_960... *
+>Cluster 531
+0	64aa, >pathogen_654... *
+>Cluster 532
+0	63aa, >pathogen_467... *
+1	63aa, >pathogen_581... at 61.90%
+2	63aa, >pathogen_868... at 80.95%
+>Cluster 533
+0	61aa, >pathogen_935... *
+>Cluster 534
+0	60aa, >pathogen_496... *
+>Cluster 535
+0	60aa, >pathogen_883... *
+>Cluster 536
+0	52aa, >pathogen_774... *
+>Cluster 537
+0	50aa, >pathogen_141... *
+>Cluster 538
+0	44aa, >pathogen_565... *
